@@ -1,0 +1,45 @@
+name: Capturas comparativo
+on:
+  push:
+    branches: [capturas-comparativo]
+    paths: ['capturar.mjs', 'resumir-lh.mjs', '.github/workflows/capturas.yml']
+permissions:
+  contents: write
+concurrency:
+  group: capturas-comparativo
+  cancel-in-progress: true
+jobs:
+  capturar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Instalar navegador
+        run: |
+          npm init -y > /dev/null
+          npm i playwright@1.49.1 lighthouse@12
+          npx playwright install --with-deps chromium
+      - name: Capturas y datos
+        run: node capturar.mjs
+      - name: Lighthouse (telefono simulado, tres corridas por sitio)
+        continue-on-error: true
+        run: |
+          mkdir -p lh
+          for i in 1 2 3; do
+            npx lighthouse https://miotracasa.mx/ --quiet --chrome-flags="--headless=new --no-sandbox" --output=json --output-path=lh/antes-portada-$i.json --only-categories=performance,accessibility,best-practices,seo || true
+            npx lighthouse https://miotracasa.travel/ --quiet --chrome-flags="--headless=new --no-sandbox" --output=json --output-path=lh/despues-portada-$i.json --only-categories=performance,accessibility,best-practices,seo || true
+          done
+          npx lighthouse https://miotracasa.mx/booking.html --quiet --chrome-flags="--headless=new --no-sandbox" --output=json --output-path=lh/antes-reserva-1.json --only-categories=performance,accessibility,best-practices,seo || true
+          npx lighthouse https://miotracasa.travel/booking.html --quiet --chrome-flags="--headless=new --no-sandbox" --output=json --output-path=lh/despues-reserva-1.json --only-categories=performance,accessibility,best-practices,seo || true
+          node resumir-lh.mjs
+      - name: Guardar resultados en la rama
+        if: always()
+        run: |
+          git config user.name "capturas-bot"
+          git config user.email "capturas-bot@users.noreply.github.com"
+          git add salida
+          git commit -m "Capturas y datos del comparativo [skip ci]" || echo "sin cambios"
+          git push
