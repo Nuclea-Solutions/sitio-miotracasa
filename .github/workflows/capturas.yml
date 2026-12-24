@@ -2,7 +2,7 @@ name: Capturas comparativo
 on:
   push:
     branches: [capturas-comparativo]
-    paths: ['capturar.mjs', 'resumir-lh.mjs', '.github/workflows/capturas.yml']
+    paths: ['capturar2.mjs', '.github/workflows/capturas.yml']
 permissions:
   contents: write
 concurrency:
@@ -20,21 +20,10 @@ jobs:
       - name: Instalar navegador
         run: |
           npm init -y > /dev/null
-          npm i playwright@1.49.1 lighthouse@12
+          npm i playwright@1.49.1
           npx playwright install --with-deps chromium
-      - name: Capturas y datos
-        run: node capturar.mjs
-      - name: Lighthouse (telefono simulado, tres corridas por sitio)
-        continue-on-error: true
-        run: |
-          mkdir -p lh
-          for i in 1 2 3; do
-            npx lighthouse https://miotracasa.mx/ --quiet --chrome-flags="--headless=new --no-sandbox" --output=json --output-path=lh/antes-portada-$i.json --only-categories=performance,accessibility,best-practices,seo || true
-            npx lighthouse https://miotracasa.travel/ --quiet --chrome-flags="--headless=new --no-sandbox" --output=json --output-path=lh/despues-portada-$i.json --only-categories=performance,accessibility,best-practices,seo || true
-          done
-          npx lighthouse https://miotracasa.mx/booking.html --quiet --chrome-flags="--headless=new --no-sandbox" --output=json --output-path=lh/antes-reserva-1.json --only-categories=performance,accessibility,best-practices,seo || true
-          npx lighthouse https://miotracasa.travel/booking.html --quiet --chrome-flags="--headless=new --no-sandbox" --output=json --output-path=lh/despues-reserva-1.json --only-categories=performance,accessibility,best-practices,seo || true
-          node resumir-lh.mjs
+      - name: Segunda pasada de capturas
+        run: node capturar2.mjs
       - name: Guardar resultados en la rama
         if: always()
         run: |
