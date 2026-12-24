@@ -1,0 +1,216 @@
+{
+ "antes-portada": [
+  {
+   "corrida": 1,
+   "url": "https://miotracasa.mx/",
+   "version": "12.8.2",
+   "formFactor": "mobile",
+   "throttling": "simulate",
+   "categorias": {
+    "performance": 0.38,
+    "accessibility": 0.81,
+    "best-practices": 0.96,
+    "seo": 0.83
+   },
+   "fcp": 9053.103999999998,
+   "lcp": 28250.793500000007,
+   "tbt": 770,
+   "cls": 0.00014237687004352206,
+   "si": 9053.103999999998,
+   "bytes": 5408713,
+   "peticiones": 36,
+   "fallosSeo": [
+    "crawlable-anchors",
+    "image-alt"
+   ],
+   "fallosAccesibilidad": [
+    "image-alt",
+    "link-name"
+   ]
+  },
+  {
+   "corrida": 2,
+   "url": "https://miotracasa.mx/",
+   "version": "12.8.2",
+   "formFactor": "mobile",
+   "throttling": "simulate",
+   "categorias": {
+    "performance": 0.34,
+    "accessibility": 0.81,
+    "best-practices": 0.96,
+    "seo": 0.83
+   },
+   "fcp": 8703.989000000001,
+   "lcp": 27968.650500000003,
+   "tbt": 125,
+   "cls": 0.4958936461475242,
+   "si": 8703.989000000001,
+   "bytes": 5408699,
+   "peticiones": 36,
+   "fallosSeo": [
+    "crawlable-anchors",
+    "image-alt"
+   ],
+   "fallosAccesibilidad": [
+    "image-alt",
+    "link-name"
+   ]
+  },
+  {
+   "corrida": 3,
+   "url": "https://miotracasa.mx/",
+   "version": "12.8.2",
+   "formFactor": "mobile",
+   "throttling": "simulate",
+   "categorias": {
+    "performance": 0.56,
+    "accessibility": 0.81,
+    "best-practices": 0.96,
+    "seo": 0.83
+   },
+   "fcp": 8753.911,
+   "lcp": 28126.456500000015,
+   "tbt": 123,
+   "cls": 0.00014403825379950808,
+   "si": 8753.911,
+   "bytes": 5408713,
+   "peticiones": 36,
+   "fallosSeo": [
+    "crawlable-anchors",
+    "image-alt"
+   ],
+   "fallosAccesibilidad": [
+    "image-alt",
+    "link-name"
+   ]
+  }
+ ],
+ "antes-reserva": [
+  {
+   "corrida": 1,
+   "url": "https://miotracasa.mx/booking.html",
+   "version": "12.8.2",
+   "formFactor": "mobile",
+   "throttling": "simulate",
+   "categorias": {
+    "performance": 0.54,
+    "accessibility": 0.82,
+    "best-practices": 0.75,
+    "seo": 1
+   },
+   "fcp": 9978.306,
+   "lcp": 13146.519,
+   "tbt": 177,
+   "cls": 0,
+   "si": 10031.445836193887,
+   "bytes": 4050009,
+   "peticiones": 80,
+   "fallosSeo": [],
+   "fallosAccesibilidad": [
+    "frame-title",
+    "heading-order",
+    "label",
+    "link-name",
+    "select-name"
+   ]
+  }
+ ],
+ "despues-portada": [
+  {
+   "corrida": 1,
+   "url": "https://miotracasa.travel/",
+   "version": "12.8.2",
+   "formFactor": "mobile",
+   "throttling": "simulate",
+   "categorias": {
+    "performance": 0.84,
+    "accessibility": 0.96,
+    "best-practices": 1,
+    "seo": 1
+   },
+   "fcp": 1693.5320000000002,
+   "lcp": 3570.032,
+   "tbt": 161,
+   "cls": 0,
+   "si": 4790.568873846279,
+   "bytes": 5056393,
+   "peticiones": 33,
+   "fallosSeo": [],
+   "fallosAccesibilidad": [
+    "link-name"
+   ]
+  },
+  {
+   "corrida": 2,
+   "url": "https://miotracasa.travel/",
+   "version": "12.8.2",
+   "formFactor": "mobile",
+   "throttling": "simulate",
+   "categorias": {
+    "performance": 0.89,
+    "accessibility": 0.96,
+    "best-practices": 1,
+    "seo": 1
+   },
+   "fcp": 1524.699,
+   "lcp": 3315.699,
+   "tbt": 33.5,
+   "cls": 0,
+   "si": 4634.992037864702,
+   "bytes": 5185738,
+   "peticiones": 33,
+   "fallosSeo": [],
+   "fallosAccesibilidad": [
+    "link-name"
+   ]
+  },
+  {
+   "corrida": 3,
+   "url": "https://miotracasa.travel/",
+   "version": "12.8.2",
+   "formFactor": "mobile",
+   "throttling": "simulate",
+   "categorias": {
+    "performance": 0.88,
+    "accessibility": 0.96,
+    "best-practices": 1,
+    "seo": 1
+   },
+   "fcp": 1726.17,
+   "lcp": 3405.67,
+   "tbt": 21,
+   "cls": 0.004254948481461742,
+   "si": 4479.869135989704,
+   "bytes": 5339424,
+   "peticiones": 43,
+   "fallosSeo": [],
+   "fallosAccesibilidad": [
+    "link-name"
+   ]
+  }
+ ],
+ "despues-reserva": [
+  {
+   "corrida": 1,
+   "url": "https://miotracasa.travel/booking.html",
+   "version": "12.8.2",
+   "formFactor": "mobile",
+   "throttling": "simulate",
+   "categorias": {
+    "performance": 0.99,
+    "accessibility": 1,
+    "best-practices": 0.79,
+    "seo": 1
+   },
+   "fcp": 1085.7275,
+   "lcp": 1385.7275,
+   "tbt": 0,
+   "cls": 0.06283507073372024,
+   "si": 1150.42425607371,
+   "bytes": 554882,
+   "peticiones": 18,
+   "fallosSeo": [],
+   "fallosAccesibilidad": []
+  }
+ ]
+}

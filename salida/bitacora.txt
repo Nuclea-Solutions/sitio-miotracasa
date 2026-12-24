@@ -1,0 +1,23 @@
+antes-portada 200 Mi Otra Casa, Sayulita alto=844 pantallas=1
+antes-suites 200 Mi Otra Casa, Suites alto=3568 pantallas=5
+antes-suite 200 Mi Otra Casa, Master Suite Sayulita alto=2375 pantallas=3
+antes-reserva 200 Mi Otra Casa, Booking alto=2415 pantallas=3
+antes-contacto 200 Mi Otra Casa, Contact alto=1838 pantallas=3
+despues-portada 200 Mi Otra Casa | Boutique hotel in Sayulita, Mexico alto=9434 pantallas=6
+despues-portada menu #abrir
+despues-suites 200 Suites | Mi Otra Casa hotel, Sayulita alto=7588 pantallas=6
+despues-suites menu #abrir
+despues-suite 200 Master Suite Sayulita | Mi Otra Casa hotel, Sayulita alto=5503 pantallas=6
+despues-suite menu #abrir
+despues-reserva 200 Book | Mi Otra Casa, Sayulita alto=4441 pantallas=6
+despues-reserva menu #abrir
+despues-contacto 200 Contact and directions | Mi Otra Casa, Sayulita alto=4461 pantallas=6
+despues-contacto menu #abrir
+despues-portada-es 200 Mi Otra Casa | Hotel boutique en Sayulita, Nayarit alto=9500 pantallas=6
+despues-portada-es menu #abrir
+reserva-nueva: campos de fecha 2
+reserva-nueva ERROR locator.fill: Timeout 30000ms exceeded.
+antes mapa del sitio: 12 páginas
+despues mapa del sitio: 34 páginas
+antes sin og:image
+despues og:image 200 https://miotracasa.travel/assets/compartir/sayulita-hotel-mi-otra-casa-boutique-hotel.jpg?v=9
