@@ -1,0 +1,8 @@
+despues-portada ok
+despues-portada-es ok
+despues-suites ok
+fechas nativas [true,true,"Check-in — Check-out"]
+texto del botón de fechas: Check-in — Check-out
+clic llegada [data-dia="2027-02-10"]
+clic salida [data-dia="2027-02-14"]
+texto del botón de fechas (final): Wed, 10 Feb – Sun, 14 Feb
